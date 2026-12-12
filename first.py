@@ -1,3 +1,3 @@
 a=12
-b=5
+b=12
 print("Result=",a+b)
