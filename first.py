@@ -1,3 +1,3 @@
-int a=12
-int b=4
+a=12
+b=5
 print("Result=",a+b)
